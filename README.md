@@ -13,6 +13,7 @@ Combino la resolución de problemas con principios de diseño como SOLID, separa
 Me interesa construir software que vaya más allá de funcionar: soluciones bien estructuradas, seguras y preparadas para evolucionar.
 
 🛠️ Stack Tecnológico
+
 Backend: C#, .NET 8, ASP.NET Core, Web API, Minimal APIs, Entity Framework Core, Dapper.
 
 Frontend: Angular, TypeScript, JavaScript, RxJS, HTML5, CSS3.
