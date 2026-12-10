@@ -14,13 +14,21 @@ Me interesa construir software que vaya más allá de funcionar: soluciones bien
 
 🛠️ Stack Tecnológico
 Backend: C#, .NET 8, ASP.NET Core, Web API, Minimal APIs, Entity Framework Core, Dapper.
+
 Frontend: Angular, TypeScript, JavaScript, RxJS, HTML5, CSS3.
+
 Bases de datos: SQL Server, Azure SQL Database, LINQ.
+
 Arquitectura y patrones: Clean Architecture, arquitectura en N capas, SOLID, CQRS, DDD, MediatR.
+
 Seguridad: ASP.NET Core Identity, JWT, Refresh Tokens, autorización basada en roles.
+
 Integración y tiempo real: SignalR, RabbitMQ, Firebase Cloud Messaging, SAP (CDS).
+
 Calidad: xUnit, FluentValidation, manejo global de excepciones.
+
 Herramientas y despliegue: Git, GitHub, Docker, Azure App Service, Swagger, Postman, Jira, Scrum.
+
 🚀 Proyectos Destacados
 
 🗳️ Proyecto de votación — API REST con Clean Architecture
