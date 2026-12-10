@@ -1,31 +1,26 @@
 👋 ¡Hola! Soy Arnovil Paternina
 
- 💻 Full Stack .NET Developer | Desarrollo de APIs REST y aplicaciones web robustas, seguras y escalables.
+💻 Full Stack .NET Developer | +3 años construyendo APIs REST y aplicaciones web robustas, seguras y escalables.
 
-Construyo soluciones de software combinando desarrollo backend, diseño de APIs, gestión de bases de datos y buenas prácticas de arquitectura. Mi enfoque está en crear aplicaciones mantenibles, con una estructura clara y orientadas a resolver necesidades reales de negocio.
+Diseño y desarrollo soluciones de software de punta a punta: backend, APIs, bases de datos y buenas prácticas de arquitectura. Mi enfoque es crear aplicaciones mantenibles, con una estructura clara, que resuelvan necesidades reales de negocio y se sostengan en producción.
 
 👨‍💻 Perfil Profesional
 
-Desarrollador de software con experiencia en el ecosistema .NET, especializado en la construcción de APIs REST con C# y ASP.NET Core. He trabajado con integración de servicios, persistencia de datos, autenticación y autorización, así como en la implementación de funcionalidades para aplicaciones empresariales.
+Desarrollador Full Stack con más de 3 años de experiencia en el ecosistema .NET, especializado en construir APIs REST con C# y ASP.NET Core. He llevado a producción funcionalidades para aplicaciones empresariales: integración con servicios externos como SAP, notificaciones en tiempo real con SignalR y Firebase, mensajería asíncrona con RabbitMQ, autenticación y autorización con Identity y JWT, y despliegues con Docker y Azure.
 
-Mi enfoque combina la resolución de problemas con principios de diseño como SOLID, separación de responsabilidades y arquitecturas mantenibles. También trabajo con Angular para el desarrollo frontend y la integración de interfaces con servicios backend.
+Combino la resolución de problemas con principios de diseño como SOLID, separación de responsabilidades y arquitecturas mantenibles. He optimizado el rendimiento de aplicaciones (por ejemplo, reemplazando AutoMapper por métodos de extensión para eliminar la reflexión en tiempo de ejecución) y cuido la calidad con pruebas unitarias en xUnit y validaciones centralizadas. En el frontend trabajo con Angular y RxJS, integrando interfaces con servicios backend.
 
 Me interesa construir software que vaya más allá de funcionar: soluciones bien estructuradas, seguras y preparadas para evolucionar.
 
 🛠️ Stack Tecnológico
-
-Backend: C#, .NET 8, ASP.NET Core, Web API, Entity Framework Core, Dapper.
-
-Frontend: Angular, TypeScript, JavaScript, HTML5, CSS3.
-
-Bases de datos: SQL Server, LINQ.
-
+Backend: C#, .NET 8, ASP.NET Core, Web API, Minimal APIs, Entity Framework Core, Dapper.
+Frontend: Angular, TypeScript, JavaScript, RxJS, HTML5, CSS3.
+Bases de datos: SQL Server, Azure SQL Database, LINQ.
 Arquitectura y patrones: Clean Architecture, arquitectura en N capas, SOLID, CQRS, DDD, MediatR.
-
 Seguridad: ASP.NET Core Identity, JWT, Refresh Tokens, autorización basada en roles.
-
-Herramientas y despliegue: Git, GitHub, Docker, Azure, Swagger, Postman.
-
+Integración y tiempo real: SignalR, RabbitMQ, Firebase Cloud Messaging, SAP (CDS).
+Calidad: xUnit, FluentValidation, manejo global de excepciones.
+Herramientas y despliegue: Git, GitHub, Docker, Azure App Service, Swagger, Postman, Jira, Scrum.
 🚀 Proyectos Destacados
 
 🗳️ Proyecto de votación — API REST con Clean Architecture
